@@ -11,3 +11,5 @@ shiori,shiori.dll
 shiori.macos,libshiori.dylib
 shiori.version,3.0
 shiori.encoding,UTF-8
+metainfo,https://raw.githubusercontent.com/syobocat/ukagaka_zig_demo/master/.ukagaka/
+githubrepo,https://github.com/syobocat/ukagaka_zig_demo

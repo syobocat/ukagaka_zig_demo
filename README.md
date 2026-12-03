@@ -11,6 +11,11 @@
 - Utataneネイティブ対応\
   `.dll`に加え`.dylib`を生成するようになっており、macOS向けベースウェアの[Utatane](https://dl.wmsci.com/utatane/)にネイティブ対応しています。
 
+## おすすめ資料
+
+- UKADOC project: <https://ukatech.shillest.net/ukadoc-spec/>
+- `.ukagaka/`ディレクトリ(metainfo)について: <https://ukatech.shillest.net/metainfo-standard/>
+
 ## ライセンス
 
 MIT-0の実質的なパブリックドメインで利用可能です。テンプレートとしてご自由にお使いください。

@@ -1,0 +1,9 @@
+//meta info
+type,ghost
+name,Demo Ghost
+sakura.name,Demo
+craftman,SyoBoN
+craftmanurl,https://syobon.net/
+uuid,sJJuqgxPOuaBCK5MQu9ulA==
+languages,Japanese
+tags,original,base-ghost
