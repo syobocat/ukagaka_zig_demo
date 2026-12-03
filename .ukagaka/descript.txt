@@ -2,8 +2,12 @@
 type,ghost
 name,Demo Ghost
 sakura.name,Demo
+//kero.name,
+//has_terms,
+//icon,
 craftman,SyoBoN
 craftmanurl,https://syobon.net/
 uuid,sJJuqgxPOuaBCK5MQu9ulA==
+//uuid_base,
 languages,Japanese
 tags,original,base-ghost
