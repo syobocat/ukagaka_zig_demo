@@ -16,11 +16,13 @@ zig build -Drelease
 
 # Create updates.txt
 pushd 'public' > /dev/null
-echo 'charset,UTF-8' > updates.txt
+tempfile=$(mktemp)
+echo 'charset,UTF-8' > "${tempfile}"
 while IFS= read -r -d '' f
 do
-    echo -e "file,${f#./}\x01$(md5sum "${f}" | awk '{print $1}')\x01size=$(wc -c "${f}" | awk '{print $1}')\x01" >> updates.txt
+    echo -e "file,${f#./}\x01$(md5sum "${f}" | awk '{print $1}')\x01size=$(wc -c "${f}" | awk '{print $1}')\x01" >> "${tempfile}"
 done < <(find . -type f -print0)
+mv "${tempfile}" 'updates.txt'
 cp 'updates.txt' 'ghost/master/'
 
 # Create .nar
