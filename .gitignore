@@ -1,7 +1,10 @@
 .zig-cache/
+zig-out/
 zig-pkg/
 
-updates.txt
 *.nar
+
+# 念のため
+updates.txt
 *.dll
 *.dylib

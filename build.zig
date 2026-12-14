@@ -50,7 +50,7 @@ pub fn build(b: *std.Build) void {
         });
 
         const install = b.addInstallArtifact(lib, .{
-            .dest_dir = .{ .override = .{ .custom = "../public/ghost/master/" } },
+            .dest_dir = .{ .override = .{ .lib = {} } },
             .implib_dir = .disabled,
             .pdb_dir = .disabled,
         });
