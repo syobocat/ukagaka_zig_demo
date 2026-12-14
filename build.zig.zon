@@ -2,7 +2,9 @@
     .name = .ukagaka_zig_demo,
     .version = "0.1.0",
 
+    // `name`を変えたらここを変更する
     .fingerprint = 0x9fda47c6277e6985,
+
     .minimum_zig_version = "0.17.0",
     .dependencies = .{
         .ukadll = .{
