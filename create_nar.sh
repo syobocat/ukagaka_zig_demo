@@ -1,11 +1,5 @@
 #!/usr/bin/env bash
 
-# - - - - - - - - - -
-
-NAME="demo_ghost"
-
-# - - - - - - - - - -
-
 set -e
 
 workdir=$(realpath "$(dirname "${0}")")
@@ -35,7 +29,7 @@ mv "${updates}" 'updates.txt'
 cp 'updates.txt' 'ghost/master/'
 
 # Create .nar
-zip -r9 "${workdir}/${NAME}.nar" .
+zip -r9 "${workdir}/ghost.nar" .
 
 # Cleanup
 rm -r "${tempdir}"
